@@ -1,4 +1,3 @@
-
 from bpe import BPETokenizer
 
 # Create tokenizer
