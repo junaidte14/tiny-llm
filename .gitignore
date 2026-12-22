@@ -1,4 +1,11 @@
-__pycache__
-data
-*.json
 .env
+
+data/
+checkpoints/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pt
+*.pth
+*.bin
+*.json
